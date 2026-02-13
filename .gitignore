@@ -1,0 +1,13 @@
+!.gitignore
+.git/ 
+.venv/
+venv/
+dist/
+build/
+.DS_Store
+.vscode/
+src/Business_Case_Analysis_Tool.egg-info/
+executables/unix/
+executables/win/
+__pycache__/
+dist/
